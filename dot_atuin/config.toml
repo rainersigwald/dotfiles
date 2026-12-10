@@ -9,7 +9,7 @@
 # timezone = "local"
 
 ## enable or disable automatic sync
-# auto_sync = true
+auto_sync = false
 
 ## enable or disable automatic update checks
 # update_check = true
@@ -33,7 +33,7 @@
 ## whether `atuin init` binds ctrl-r and the up arrow to search
 ## passing `--disable-ctrl-r` or `--disable-up-arrow` to `atuin init` turns them off either way
 # bind_ctrl_r = true
-# bind_up_arrow = true
+bind_up_arrow = false
 
 ## which search mode to use when atuin is invoked from a shell up-key binding
 ## the accepted values are identical to those of "search_mode"
